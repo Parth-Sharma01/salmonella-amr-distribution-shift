@@ -145,7 +145,7 @@ Random cross-validation alone may overstate genomic AMR model generalisability. 
 
 ## Data, Code, and Declarations
 
-- **Data & Code Availability:** BV-BRC `genome_amr` and NCBI Datasets v2 assemblies are publicly available. The final analysis scripts, accession manifest, verified tables, figures, and supplementary files are archived in the accompanying reproducibility package ([INSERT PUBLIC REPOSITORY / ZENODO DOI BEFORE SUBMISSION]).
+- **Data & Code Availability:** BV-BRC `genome_amr` and NCBI Datasets v2 assemblies are publicly available. The final analysis scripts, accession manifest, verified tables, figures, and supplementary files are archived in the accompanying reproducibility package (https://github.com/Parth-Sharma01/salmonella-amr-distribution-shift).
 - **Funding:** None. **Competing interests:** None. **Ethics:** Not applicable.
 - **Author contributions:** Parth Sharma: Conceptualisation, Methodology, Software, Formal analysis, Data curation, Writing – original draft, Visualisation. Vandana Guleria: Supervision, Conceptualisation, Writing – review & editing.
 - **AI-use disclosure:** The authors used Google Antigravity to assist with code auditing, statistical verification, and manuscript editing under author supervision.
