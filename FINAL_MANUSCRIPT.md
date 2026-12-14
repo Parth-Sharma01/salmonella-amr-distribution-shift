@@ -135,6 +135,8 @@ The observed performance differences may indicate that tree-based models rely mo
 - **Population-structure & determinant proxies:** Used MLST, 15-clade cosine clustering, and a custom 31-mer comparator rather than core-genome SNP phylogenies or validated clinical ResFinder/AMRFinderPlus/PointFinder software.
 - **Underpowered ciprofloxacin:** Excluded (10 resistant / 512 susceptible).
 
+Future validation should evaluate locked models against an independent external surveillance cohort outside BV-BRC—such as prospective clinical or food-safety isolates from EnteroBase or national reference laboratories—with harmonized broth microdilution or disk-diffusion AST breakpoints, balanced non-USA geographic representation, and diverse non-Typhimurium serovars.
+
 ---
 
 ## 5. Conclusions
