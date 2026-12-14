@@ -1,0 +1,7 @@
+country,model,n_train,n_test,n_res,n_sus,tp,tn,fp,fn,roc_auc,mean_prob_res,mean_prob_sus,median_prob_res,median_prob_sus,top_serovar_in_country
+Australia,LR_L2,773,197,12,185,2,175,10,10,0.7414,0.2594,0.0876,0.1675,0.0099,Typhimurium
+Australia,RandomForest,773,197,12,185,0,175,10,12,0.1245,0.2381,0.3737,0.2433,0.3967,Typhimurium
+United Kingdom,LR_L2,808,162,133,29,125,9,20,8,0.6855,0.898,0.6919,0.9877,0.9182,Typhimurium
+United Kingdom,RandomForest,808,162,133,29,125,3,26,8,0.6171,0.6661,0.6286,0.6733,0.6367,Typhimurium
+USA,LR_L2,462,508,242,266,205,218,48,37,0.9071,0.8385,0.1899,0.9999,0.0091,Typhimurium var. 5-
+USA,RandomForest,462,508,242,266,184,185,81,58,0.8086,0.5763,0.4356,0.58,0.4333,Typhimurium var. 5-

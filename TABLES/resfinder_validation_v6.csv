@@ -1,0 +1,10 @@
+antibiotic,subset,n,tp,tn,fp,fn,bal_acc,mcc
+tetracycline,All_isolates,972,414,540,9,9,0.9812,0.9623
+tetracycline,USA_holdout,508,240,266,0,2,0.9959,0.9921
+tetracycline,One_per_MLST_dedup,99,27,72,0,0,1.0,1.0
+ampicillin,All_isolates,551,208,334,4,5,0.9823,0.9655
+ampicillin,USA_holdout,291,107,182,0,2,0.9908,0.9854
+ampicillin,One_per_MLST_dedup,76,16,60,0,0,1.0,1.0
+chloramphenicol,All_isolates,544,108,425,7,4,0.974,0.9389
+chloramphenicol,USA_holdout,288,30,255,1,2,0.9668,0.9467
+chloramphenicol,One_per_MLST_dedup,75,7,67,0,1,0.9375,0.9285

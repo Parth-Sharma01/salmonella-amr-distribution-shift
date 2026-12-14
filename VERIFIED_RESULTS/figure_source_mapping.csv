@@ -1,0 +1,12 @@
+figure_num,figure_file,source_data_csv,plotting_script
+1,fig1_workflow_v5.png,dataset_validation_v6.csv,generate_v5_figures.py
+2,fig2_population_bias_v5.png,selection_bias_validation_v6.csv,generate_v5_figures.py
+3,fig3_roc_pr_v5.png,canonical_oof_v4.npz,generate_v5_figures.py
+4,fig4_generalisation_shift_v5.png,canonical_results_v4.csv,generate_v5_figures.py
+5,fig5_calibration_v5.png,calibration_analysis_v4.csv,generate_v5_figures.py
+6,fig6_distance_error_v5.png,partial_spearman_verified_v6.csv,generate_v5_figures.py
+7,fig7_determinants_v5.png,determinants_dedup_v5.csv,generate_v5_figures.py
+8,fig8_feature_stability_localisation_v5.png,kmer_localisation_verified_v6.csv,generate_v5_figures.py
+9,fig9_fair_ablation_v5.png,ablation_verified_v6.csv,generate_v5_figures.py
+10,fig10_loco_loso_v5.png,loso_loco_v4.csv,generate_v5_figures.py
+11,fig_loco_australia_forensic_v6.png,loco_australia_verified_v6.csv,independent_verify_v6.py

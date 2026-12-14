@@ -1,0 +1,9 @@
+**Background:** Whole-genome k-mer machine-learning (ML) models are widely explored for antimicrobial resistance (AMR) prediction, yet random cross-validation may place clonally related isolates across partitions, overstating generalisability.
+
+**Objective:** To evaluate genomic AMR prediction under lineage, genomic-similarity, and geographic shifts in *Salmonella enterica*.
+
+**Methods:** Laboratory-measured BV-BRC records were curated for tetracycline (n = 972; 423 resistant, 549 susceptible), ampicillin (n = 551), and chloramphenicol (n = 544); ciprofloxacin (10 resistant) was excluded as underpowered. Normalised 5-mer profiles (1,024 features) were evaluated across six balanced models and a custom 31-mer resistance-determinant comparator using random, MLST-lineage, cosine-similarity, and internal geographic holdout splits, with MLST-cluster paired bootstraps and paired DeLong tests.
+
+**Results:** Included tetracycline genomes were USA- and *S. Typhimurium*-enriched relative to excluded records (52.26% vs. 0.59% USA origin; OR = 185.03). For tetracycline, LR_L2 AUC decreased from 0.9564 under random cross-validation to 0.9012 under MLST-lineage validation and 0.9071 in the internal USA holdout (n = 508), where Random Forest achieved 0.8086 (difference = 0.0985; FDR-adjusted p = 3.60 × 10⁻⁶). The custom 31-mer resistance-determinant comparator achieved MCC = 0.99 for tetracycline in this holdout. On chloramphenicol MLST-lineage validation, the LR_L2 versus Random Forest difference (0.7895 vs. 0.7008) was non-significant (FDR-adjusted p = 0.348). Under Australia leave-one-country-out evaluation (n = 197; 12 resistant), Random Forest AUC was 0.1245 versus 0.7414 for LR_L2.
+
+**Conclusion:** Random cross-validation alone may overstate genomic AMR model generalisability. Geographic and lineage-aware validation should accompany genomic AMR prediction claims, and results should be read in light of the USA-enriched dataset.

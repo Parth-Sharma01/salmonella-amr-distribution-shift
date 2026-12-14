@@ -1,0 +1,5 @@
+antibiotic,kept_total,kept_resistant,kept_susceptible,dup_sha256_groups,dup_accession_groups,near_identical_5mer_pairs
+tetracycline,972,423,549,0,0,8514
+ampicillin,551,213,338,0,0,8514
+chloramphenicol,544,112,432,0,0,8514
+ciprofloxacin,522,10,512,0,0,8514

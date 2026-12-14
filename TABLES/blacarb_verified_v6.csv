@@ -1,0 +1,6 @@
+allele,length_bp,exact_seq_identity_vs_blaCARB2_pct,shared_31mers,jaccard_31mer
+blaCARB-1,867,91.81,806,0.9286
+blaCARB-2,867,100.0,837,1.0
+blaCARB-3,867,64.71,806,0.9286
+blaCARB-11,867,29.41,806,0.9286
+blaCARB-50,867,1.5,779,0.8704
