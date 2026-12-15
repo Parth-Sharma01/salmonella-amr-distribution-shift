@@ -1,6 +1,6 @@
 # Evaluating Genomic Antimicrobial-Resistance Prediction Under Lineage and Geographic Shifts in *Salmonella enterica*
 
-**Authors:** Parth Sharma¹, Vandana Guleria¹*  
+**Authors:** Parth Sharma¹, Vandana Guleria²*  
 **Affiliation:** ¹School of Bioengineering and Food Technology, Shoolini University, Solan, Himachal Pradesh, India  
 **Corresponding author:** Dr. Vandana Guleria (vandanaguleria22@gmail.com)
 
